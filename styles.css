@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #ff9a9e, #fad0c4);
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 15px;
+  width: 80%;
+  max-width: 300px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #ff4d6d;
+  color: white;
+}
+
+.visor {
+  margin-top: 20px;
+}
+
+.visor img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 15px;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: 0.5s;
+}
